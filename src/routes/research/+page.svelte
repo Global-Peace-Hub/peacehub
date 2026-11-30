@@ -10,6 +10,10 @@
             <div class="publication_content">
                 <h4>2026</h4>
                 <p>
+                    <strong>Christine Bell, Matthew Benson-Strohmayer, Luke Cooper, Mary Kaldor, and Mateja Peter</strong> (2026)
+                    ‘The Fragmentation of War and Peace: Rethinking Peace Processes in a Polycentric World’. Journal of Intervention and Statebuilding, online first.
+                </p>
+                <p>
                     <strong
                         >Sara Hellmüller, Fanny Badache, Corinne Bara, Richard
                         Caplan, Cedric de Coning, Marco Donati, Allard Duursma,
@@ -45,6 +49,46 @@
                         Role of Militarised Mediators in Modern Insurgencies.’</a
                     > Civil Wars, 1–50.
                 </p>
+                <p>
+                    <strong>Mateja Peter, Elisa D’Amico, Kasia Houghton, and Sanja Badanjak</strong> (2026)
+                    <a
+                        href="https://doi.org/10.7488/era/7212"
+                        target="_blank"
+                        >Current Trends in Mediation: MEND Key Findings [Policy Brief].</a
+                    > PeaceRep: The Peace and Conflict Resolution Evidence Platform, University of Edinburgh.
+                </p>
+                <p>
+                    <strong>Mateja Peter, Elisa D’Amico, Kasia Houghton, and Sanja Badanjak</strong> (2026)
+                    <a
+                        href="https://peacerep.org/publication/mediation-in-2025-navigating-overlapping-conflict-systems/"
+                        target="_blank"
+                        >Mediation in 2025: Navigating Overlapping Conflict Systems [MEND Data Series].</a
+                    > PeaceRep: The Peace and Conflict Resolution Evidence Platform, University of Edinburgh.
+                </p>
+                <p>
+                    <strong>Mateja Peter</strong> (2026)
+                    <a
+                        href="https://peacerep.org/key-findings/third-parties/"
+                        target="_blank"
+                        >PeaceRep Key Findings: Third Parties as Peace Actors.</a
+                    > PeaceRep: The Peace and Conflict Resolution Evidence Platform, University of Edinburgh.
+                </p>
+                <p>
+                    <strong>Juline Beaujouan and Kasia Houghton</strong> (2026)
+                    <a
+                        href="https://peacerep.org/key-findings/humanitarian-affairs/"
+                        target="_blank"
+                        >PeaceRep Key Findings: Humanitarian Affairs.</a
+                    > PeaceRep: The Peace and Conflict Resolution Evidence Platform, University of Edinburgh.
+                </p>
+                <p>
+                    <strong>Sanja Badanjak and Laura Wise</strong> (2026)
+                    <a
+                        href="https://peacerep.org/key-findings/ceasefires/"
+                        target="_blank"
+                        >PeaceRep Key Findings: Ceasefires (updated from Ceasefires Key Findings, as compiled by the PeaceRep UoE team).</a
+                    > PeaceRep: The Peace and Conflict Resolution Evidence Platform, University of Edinburgh.
+                </p>
                 <h4>2025</h4>
                 <p>
                     <strong>Mateja Peter</strong> (2025)
@@ -66,7 +110,7 @@
                         target="_blank"
                         >Private goods for peace: Economic provisions of peace
                         agreements and the durability of peace.</a
-                    > Journal of Peace Research.
+                    > Journal of Peace Research, 62(6), 2001–2019.
                 </p>
 
                 <p>
@@ -88,6 +132,10 @@
                         >‘The Dayton Peace Process: A Keyhole into Russian and
                         Chinese Engagement with Liberal Peacebuilding.’</a
                     > International Peacekeeping 32(4), 865–891.
+                </p>
+                <p>
+                    <strong>Mateja Peter</strong> (2025)
+                    ‘Non-Western Approaches to Peacebuilding.’ In Louise Mallinder, Rachel Killean, and Lauren Dempster (eds.), Elgar Concise Encyclopaedia of Law and Peace. Cheltenham: Edward Elgar.
                 </p>
                 <p>
                     <strong>Elisa D’Amico</strong> (2025)
@@ -151,6 +199,14 @@
                         Database Development.</a
                     > Peace Analytics Series, University of Edinburgh: Peace and
                     Conflict Resolution Evidence Platform: November 2024.
+                </p>
+                <p>
+                    <strong>Elisa D’Amico</strong> (2024)
+                    <a
+                        href="https://doi.org/10.4995/carma2024.2024.17695"
+                        target="_blank"
+                        >Enhancing Conflict Mediation Research: Introducing the Innovative Global Peace Actors Database (GLO-PAD).</a
+                    > Proceedings of the 6th International Conference on Advanced Research Methods and Analytics (CARMA 2024), Valencia.
                 </p>
                 <p>
                     <strong>Kasia Houghton</strong> (2024).
