@@ -201,14 +201,6 @@
                     Conflict Resolution Evidence Platform: November 2024.
                 </p>
                 <p>
-                    <strong>Elisa D’Amico</strong> (2024)
-                    <a
-                        href="https://doi.org/10.4995/carma2024.2024.17695"
-                        target="_blank"
-                        >Enhancing Conflict Mediation Research: Introducing the Innovative Global Peace Actors Database (GLO-PAD).</a
-                    > Proceedings of the 6th International Conference on Advanced Research Methods and Analytics (CARMA 2024), Valencia.
-                </p>
-                <p>
                     <strong>Kasia Houghton</strong> (2024).
                     <a
                         href="https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003372011-6/competition-norms-kasia-houghton"
