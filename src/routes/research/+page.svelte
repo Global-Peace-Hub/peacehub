@@ -36,6 +36,15 @@
                         Make War.’</a
                     > Journal of Intervention and Statebuilding, 1–22.
                 </p>
+                <p>
+                    <strong>Kasia Houghton and Elisa D’Amico</strong> (2026)
+                    <a
+                        href="https://doi.org/10.1080/13698249.2026.2718659"
+                        target="_blank"
+                        >‘Financial Dependencies and Conflict Resolution: The
+                        Role of Militarised Mediators in Modern Insurgencies.’</a
+                    > Civil Wars, 1–50.
+                </p>
                 <h4>2025</h4>
                 <p>
                     <strong>Mateja Peter</strong> (2025)
