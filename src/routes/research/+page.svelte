@@ -8,25 +8,26 @@
         <h3 id="research-heading">Research</h3>
         <div id="publications">
             <div class="publication_content">
-                <h4>2025</h4>
+                <h4>2026</h4>
                 <p>
                     <strong
                         >Sara Hellmüller, Fanny Badache, Corinne Bara, Richard
                         Caplan, Cedric de Coning, Marco Donati, Allard Duursma,
-                        Tânia Felicio, Ibrahim Fraihat, Courtney J Fung, Monica
+                        Tânia Felicio, Ibrahim Fraihat, Courtney J. Fung, Monica
                         Herz, Annika Hilding Norberg, Tetsuro Iji, Ferdinand
                         Kwaku Danso, Mateja Peter, Margaux Pinaud, Lisa Reefke,
                         Bilal Salaymeh, Ekaterina Stepanova, Maximilian Stoller,
-                        Shuhrat Sulaymanov, Stephanie Williams, Xinyu Yuan</strong
+                        Shuhrat Sulaymanov, Stephanie Williams, and Xinyu Yuan</strong
                     >
-                    (2025)
+                    (2026)
                     <a
                         href="https://academic.oup.com/ia/advance-article/doi/10.1093/ia/iiaf190/8355991"
                         target="_blank"
-                        >Rethinking UN peace and security engagements in a
-                        changing world.</a
-                    > International Affairs, online first.
+                        >‘Rethinking UN Peace and Security Engagements in a
+                        Changing World’.</a
+                    > International Affairs, 102(1), 261-71.
                 </p>
+                <h4>2025</h4>
                 <p>
                     <strong>Mateja Peter</strong> (2025)
                     <a
@@ -68,7 +69,7 @@
                         target="_blank"
                         >‘The Dayton Peace Process: A Keyhole into Russian and
                         Chinese Engagement with Liberal Peacebuilding.’</a
-                    > International Peacekeeping, online first, 1–27.
+                    > International Peacekeeping 32(4), 865–891.
                 </p>
                 <p>
                     <strong>Elisa D’Amico</strong> (2025)
