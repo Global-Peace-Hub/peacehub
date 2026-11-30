@@ -27,6 +27,15 @@
                         Changing World’.</a
                     > International Affairs, 102(1), 261-71.
                 </p>
+                <p>
+                    <strong>Kasia Houghton</strong> (2026)
+                    <a
+                        href="https://doi.org/10.1080/17502977.2026.2697527"
+                        target="_blank"
+                        >‘Peacemongering in Violent Conflicts: Making Peace to
+                        Make War.’</a
+                    > Journal of Intervention and Statebuilding, 1–22.
+                </p>
                 <h4>2025</h4>
                 <p>
                     <strong>Mateja Peter</strong> (2025)
